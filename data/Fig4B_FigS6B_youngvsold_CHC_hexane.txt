@@ -77,5 +77,5 @@ trial9_hex_oldF1 0.239 hex_oldF
 trial9_hex_oldF2 0.169 hex_oldF 
 trial10_hex_youngF1 0.134 hex_youngF
 trial10_hex_youngF2 0.097 hex_youngF 
-trial10_hex_oldF2 0.163 hex_oldF
+trial10_hex_oldF1 0.163 hex_oldF
 trial10_hex_oldF2 0.286 hex_oldF  
