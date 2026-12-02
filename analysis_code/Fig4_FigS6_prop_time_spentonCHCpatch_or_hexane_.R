@@ -72,7 +72,7 @@ wilcox.test(as.numeric(prop_time_in_circle) ~ exp, data = df_subset, exact = FAL
 
 ####Fig S6B
 ####young vs old hexane
-df <- read.table("Fig4B_FisS6B_youngvsold_CHC_hexane.txt", sep = "", header = TRUE)
+df <- read.table("Fig4B_FigS6B_youngvsold_CHC_hexane.txt", sep = "", header = TRUE)
 
 df_subset <- subset(df, exp %in% c("hex_oldF","hex_youngF"))
 
