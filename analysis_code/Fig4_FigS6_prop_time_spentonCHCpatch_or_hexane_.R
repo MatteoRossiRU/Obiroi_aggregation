@@ -7,7 +7,8 @@ setwd("/Users/matteorossi/Desktop/")
 ####Fig 4B
 #### young vs old CHC
 setwd("/Users/matteorossi/Desktop/")
-df <- read.table("Fig4B_FigS6B_youngvsold_CHC_hexane.txt", sep = "", header = TRUE)
+df <- read.table("Fig4B_FigS6B_youngvsold_CHC_hexane.txt",
+                 sep = "", header = TRUE)
 
 df_subset <- subset(df, exp %in% c("CHC_youngF","CHC_oldF"))
 
