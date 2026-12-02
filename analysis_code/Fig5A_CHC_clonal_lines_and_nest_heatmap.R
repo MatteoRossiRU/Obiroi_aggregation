@@ -17,9 +17,11 @@ library("readxl")
 setwd("/Users/matteorossi/Desktop/")
 
 #### Data analysis for Filterpaper####
-chc<-read.table("Fig5A_S6A_table_clonal_lines_and_nest.txt", sep = "\t", header = T,row.names=1)
-chc2<-chc[,-c(1:4)]
-id <- read.table("Fig5A_S6A_metadata_clonal_lines_and_nest.txt", sep = "\t", header = T)
+chc <- read.table("Fig5A_FigS7A_table_CHC_clonal_lines_and_nest.txt",
+                  sep = "\t", header = T, row.names=1)
+
+id <- read.table("Fig5A_FigS7A_metadata_clonal_lines_and_nest.txt",
+                 sep = "\t", header = T)
 
 
 #Factors
